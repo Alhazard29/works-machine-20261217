@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the one-line entry for the make.fun bounty."""
+"""Write the one-line entry to /output/entry.txt for the make.fun bounty.
+
+The line is fixed text; the program only guarantees the output file
+exists, ends with a newline, and is world-readable for the grader.
+"""
 
 import os
 
